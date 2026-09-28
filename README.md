@@ -1,5 +1,5 @@
 # 💫 About Me:
-Im a high-school graduate highlt intrested in AI learning and automation<br>
+Im a high-school graduate highly intrested in AI/ML learning and neural networks <br>
 
 
 ## 🌐 Socials:
